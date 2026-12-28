@@ -3,8 +3,8 @@
   "short_name": "Inventory",
   "start_url": "/Inventory-Pro/",
   "display": "standalone",
-  "background_color": "#0a1931",
-  "theme_color": "#0a1931",
+  "background_color": "#02182D",
+  "theme_color": "#02182D",
   "icons": [
     {
       "src": "https://i.ibb.co.com/DHQk3Nby/file-0000000075f0921188ae3d4ac34f65ad.png",
