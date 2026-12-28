@@ -3,16 +3,16 @@
   "short_name": "Inventory",
   "start_url": "/Inventory-Pro/",
   "display": "standalone",
-  "background_color": "#001a66",
+  "background_color": "#0a1931",
   "theme_color": "#0a1931",
   "icons": [
     {
-      "src": "https://i.ibb.co.com/Z6gYQ5YP/file-00000000426092119b4e2994d1acffd4.png",
+      "src": "https://i.ibb.co.com/DHQk3Nby/file-0000000075f0921188ae3d4ac34f65ad.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "https://i.ibb.co.com/Z6gYQ5YP/file-00000000426092119b4e2994d1acffd4.png",
+      "src": "https://i.ibb.co.com/DHQk3Nby/file-0000000075f0921188ae3d4ac34f65ad.png",
       "sizes": "512x512",
       "type": "image/png"
     }
