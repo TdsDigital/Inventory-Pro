@@ -35,5 +35,12 @@
   allow="camera; microphone"
   allowfullscreen
 ></iframe>
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/Inventory-Pro/sw.js');
+    });
+  }
+</script>
 </body>
 </html>
